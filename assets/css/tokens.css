@@ -1,0 +1,97 @@
+/* ==========================================================================
+   TOKENS DE DESIGN — Além do Clima
+   Aqui ficam TODAS as cores, tamanhos e espaçamentos do site.
+   Para mudar a aparência de tudo, basta editar este arquivo.
+   Todas as combinações de cor de texto/fundo foram verificadas (WCAG AA).
+   ========================================================================== */
+
+:root {
+  /* ---- Marca (compartilhada pelas duas áreas) ---- */
+  --marca-tinta: #0b1f33;        /* texto principal / fundos escuros */
+  --marca-tinta-2: #35495e;      /* texto secundário */
+  --marca-papel: #ffffff;
+  --marca-fundo: #f5f8fb;        /* fundo neutro de páginas */
+  --marca-linha: #d5dfe9;        /* bordas suaves */
+
+  /* ---- Área Educativa: azul e verde ---- */
+  --edu-azul: #0a5aa8;
+  --edu-azul-escuro: #06365f;
+  --edu-verde: #0b7a5a;
+  --edu-verde-claro: #d9f2e9;
+  --edu-azul-claro: #e3f0fb;
+  --edu-destaque: #14b88a;       /* só decorativo, nunca para texto */
+
+  /* ---- Área Emergencial: vermelho e laranja ---- */
+  --eme-vermelho: #b3261e;
+  --eme-vermelho-escuro: #6e130e;
+  --eme-laranja: #c2410c;
+  --eme-laranja-claro: #ffe9d9;
+  --eme-vermelho-claro: #fde8e6;
+  --eme-destaque: #ff7a2f;       /* só decorativo, nunca para texto */
+
+  /* ---- Cores por região do mapa (usadas na etapa do mapa) ---- */
+  --reg-norte: #0f8a6d;
+  --reg-nordeste: #d97706;
+  --reg-centro-oeste: #7a5cc7;
+  --reg-sudeste: #0a5aa8;
+  --reg-sul: #0e7490;
+
+  /* ---- Tipografia (fontes do próprio aparelho: rápidas e funcionam offline) ---- */
+  --fonte-texto: system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+  --fonte-titulo: "Avenir Next", "Segoe UI", system-ui, -apple-system, Roboto, Arial, sans-serif;
+  --fonte-dados: ui-monospace, "SF Mono", "Cascadia Mono", Consolas, monospace;
+
+  --texto-xs: 0.8125rem;
+  --texto-sm: 0.9375rem;
+  --texto-base: 1.0625rem;
+  --texto-lg: 1.25rem;
+  --titulo-3: clamp(1.25rem, 1.1rem + 0.6vw, 1.5rem);
+  --titulo-2: clamp(1.6rem, 1.3rem + 1.4vw, 2.25rem);
+  --titulo-1: clamp(2.1rem, 1.5rem + 3vw, 3.6rem);
+
+  /* ---- Espaçamento, formas e sombras ---- */
+  --esp-1: 0.25rem;
+  --esp-2: 0.5rem;
+  --esp-3: 0.75rem;
+  --esp-4: 1rem;
+  --esp-5: 1.5rem;
+  --esp-6: 2rem;
+  --esp-7: 3rem;
+  --esp-8: 5rem;
+  --raio: 14px;
+  --raio-g: 22px;
+  --largura: 1180px;
+  --sombra-1: 0 1px 2px rgb(11 31 51 / 0.08), 0 4px 14px rgb(11 31 51 / 0.07);
+  --sombra-2: 0 2px 4px rgb(11 31 51 / 0.1), 0 14px 34px rgb(11 31 51 / 0.14);
+  --transicao: 220ms cubic-bezier(0.2, 0.7, 0.2, 1);
+
+  /* ---- Variáveis que mudam conforme a área (definidas nos temas) ---- */
+  --tema-primaria: var(--marca-tinta);
+  --tema-secundaria: var(--marca-tinta-2);
+  --tema-escuro: var(--marca-tinta);
+  --tema-claro: var(--marca-fundo);
+  --tema-claro-2: #e8eef4;
+  --tema-destaque: #3ddbb0;
+
+  /* ---- Superfícies e texto (os temas invertem estes valores) ---- */
+  --pag: #ffffff;
+  --sup: #ffffff;
+  --sup-2: var(--marca-fundo);
+  --txt: var(--marca-tinta);
+  --txt-2: var(--marca-tinta-2);
+  --borda: var(--marca-linha);
+  --link: var(--tema-primaria);
+  --linha: var(--marca-linha);   /* apelidos usados em funcionalidades */
+  --tinta: var(--marca-tinta);
+
+  /* ---- v2: educativo (imersivo) ---- */
+  --edu-abismo: #04141f;
+  --edu-mar: #0a2a40;
+  --edu-ciano: #5fd4ff;
+  --edu-lima: #7ff0c3;
+  /* ---- v2: emergencial (acolhedor, direto) ---- */
+  --eme-creme: #fff5ee;
+  --eme-vinho: #4a0d09;
+  --eme-sol: #ffb020;
+  --fonte-titulo-eme: "Arial Rounded MT Bold", "Trebuchet MS", "Segoe UI", system-ui, Arial, sans-serif;
+}

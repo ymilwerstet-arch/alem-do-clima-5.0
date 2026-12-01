@@ -1,0 +1,38 @@
+[
+  {
+    "slug": "enchentes",
+    "titulo": "Enchentes e inundações",
+    "resumo": "Quando a água sobe rápido e invade ruas e casas.",
+    "icone": "agua"
+  },
+  {
+    "slug": "deslizamentos",
+    "titulo": "Deslizamentos de terra",
+    "resumo": "Encostas que cedem depois de muita chuva.",
+    "icone": "montanha"
+  },
+  {
+    "slug": "temporais",
+    "titulo": "Temporais e vendavais",
+    "resumo": "Vento forte, raios, granizo e chuva intensa.",
+    "icone": "raio"
+  },
+  {
+    "slug": "secas",
+    "titulo": "Seca e estiagem",
+    "resumo": "Longos períodos sem chuva e falta de água.",
+    "icone": "sol"
+  },
+  {
+    "slug": "ondas-de-calor",
+    "titulo": "Ondas de calor",
+    "resumo": "Dias seguidos de temperatura muito acima do normal.",
+    "icone": "termometro"
+  },
+  {
+    "slug": "ondas-de-frio",
+    "titulo": "Ondas de frio e geadas",
+    "resumo": "Queda forte de temperatura, frio intenso e geada.",
+    "icone": "floco"
+  }
+]

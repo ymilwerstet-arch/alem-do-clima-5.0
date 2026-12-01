@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400" role="img" aria-label="Globo terrestre com correntes e isóbaras">
+<defs><radialGradient id="o" cx="35%" cy="30%" r="80%"><stop offset="0" stop-color="#3aa0ff"/><stop offset=".55" stop-color="#0a5aa8"/><stop offset="1" stop-color="#04233d"/></radialGradient>
+<clipPath id="c"><circle cx="200" cy="200" r="180"/></clipPath></defs>
+<circle cx="200" cy="200" r="190" fill="none" stroke="#5fd4ff" stroke-opacity=".25" stroke-width="2"/>
+<circle cx="200" cy="200" r="180" fill="url(#o)"/>
+<g clip-path="url(#c)">
+<path d="M150 70c30-10 60 5 70 30s-10 40-35 45-50 20-55 55-30 40-45 20-5-60 5-90 25-50 60-60z" fill="#14b88a" opacity=".85"/>
+<path d="M235 190c25-8 55 5 60 35s-5 60-25 85-40 25-45-5 0-60-5-80 5-30 15-35z" fill="#7ff0c3" opacity=".8"/>
+<path d="M300 90c20-5 40 10 35 30s-30 25-45 15-10-40 10-45z" fill="#14b88a" opacity=".7"/>
+<g fill="none" stroke="#fff" stroke-opacity=".35" stroke-width="1.5"><path d="M20 140c60-30 120 20 180 0s120-30 190 10"/><path d="M20 200c60-30 120 20 180 0s120-30 190 10"/><path d="M20 260c60-30 120 20 180 0s120-30 190 10"/><ellipse cx="200" cy="200" rx="70" ry="180"/><ellipse cx="200" cy="200" rx="140" ry="180"/></g>
+<path d="M20 235c50 25 90-10 140 5s90 25 140 0" fill="none" stroke="#ffb020" stroke-width="5" stroke-linecap="round" stroke-dasharray="2 12" opacity=".9"/>
+</g></svg>

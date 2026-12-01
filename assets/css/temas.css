@@ -1,0 +1,112 @@
+/* ==========================================================================
+   TEMAS — duas experiências, uma marca.
+   data-tema="educativo"   → escuro, científico, exploratório (azul e verde)
+   data-tema="emergencial" → claro e quente, direto, ilustrado (vermelho e laranja)
+   data-tema="marca"       → home: apresenta as duas
+   ========================================================================== */
+
+/* ---------- EDUCATIVO ---------- */
+html[data-tema="educativo"] {
+  --tema-primaria: var(--edu-ciano);
+  --tema-secundaria: var(--edu-lima);
+  --tema-escuro: var(--edu-abismo);
+  --tema-claro: rgb(95 212 255 / 0.12);
+  --tema-claro-2: rgb(127 240 195 / 0.12);
+  --tema-destaque: var(--edu-lima);
+  --pag: var(--edu-abismo);
+  --sup: rgb(255 255 255 / 0.06);
+  --sup-2: rgb(255 255 255 / 0.04);
+  --txt: #e9f4fb;
+  --txt-2: #a9c4d6;
+  --borda: rgb(255 255 255 / 0.16);
+  --link: var(--edu-ciano);
+  --marca-linha: rgb(255 255 255 / 0.16);
+  --marca-fundo: rgb(255 255 255 / 0.04);
+  --marca-tinta: #e9f4fb;
+  --marca-tinta-2: #a9c4d6;
+  color-scheme: dark;
+}
+html[data-tema="educativo"] body {
+  background:
+    radial-gradient(60rem 30rem at 85% -5%, rgb(20 184 138 / 0.18), transparent 60%),
+    radial-gradient(50rem 28rem at -10% 20%, rgb(10 90 168 / 0.35), transparent 60%),
+    var(--edu-abismo);
+  color: var(--txt);
+}
+html[data-tema="educativo"] .cabecalho { background: rgb(4 20 31 / 0.88); border-color: var(--borda); }
+html[data-tema="educativo"] .marca,
+html[data-tema="educativo"] .nav a,
+html[data-tema="educativo"] .menu-botao { color: #e9f4fb; }
+html[data-tema="educativo"] .marca small { color: var(--txt-2); }
+html[data-tema="educativo"] .menu-botao { background: var(--sup); border-color: var(--borda); }
+html[data-tema="educativo"] .nav a:hover { background: var(--sup); }
+html[data-tema="educativo"] .nav a[aria-current="page"] { background: rgb(95 212 255 / 0.16); color: #fff; }
+html[data-tema="educativo"] .nav-movel { background: var(--edu-abismo); border-color: var(--borda); }
+html[data-tema="educativo"] .nav-movel a { color: #e9f4fb; border-color: var(--borda); }
+html[data-tema="educativo"] :focus-visible { outline-color: var(--edu-ciano); box-shadow: 0 0 0 6px var(--edu-abismo); }
+html[data-tema="educativo"] .heroi { background: transparent; }
+html[data-tema="educativo"] .heroi::before { opacity: 0.35; mix-blend-mode: screen; }
+html[data-tema="educativo"] .botao--primario { background: var(--edu-lima); color: #032218; }
+html[data-tema="educativo"] .botao--primario:hover { background: #a6f7d9; }
+html[data-tema="educativo"] .botao--contorno { color: #e9f4fb; border-color: rgb(255 255 255 / 0.5); }
+html[data-tema="educativo"] .botao--claro { background: var(--edu-ciano); color: #031724; }
+html[data-tema="educativo"] .cartao,
+html[data-tema="educativo"] .painel-dados,
+html[data-tema="educativo"] .fonte-info,
+html[data-tema="educativo"] .quiz-opcao,
+html[data-tema="educativo"] .regiao-btn,
+html[data-tema="educativo"] .cenario,
+html[data-tema="educativo"] .lista-check label {
+  background: var(--sup); color: var(--txt); border-color: var(--borda); box-shadow: none;
+}
+html[data-tema="educativo"] .cartao { border-top: 3px solid var(--edu-ciano); backdrop-filter: blur(6px); }
+html[data-tema="educativo"] .cartao p,
+html[data-tema="educativo"] .lead { color: var(--txt-2); }
+html[data-tema="educativo"] .fonte-info dt { color: var(--edu-lima); }
+html[data-tema="educativo"] .fonte-info { border-left-color: var(--edu-lima); }
+html[data-tema="educativo"] .nota,
+html[data-tema="educativo"] .aviso-conteudo { background: rgb(95 212 255 / 0.1); border-left-color: var(--edu-ciano); color: var(--txt); }
+html[data-tema="educativo"] .aviso { background: var(--sup); color: var(--txt); border-color: var(--borda); }
+html[data-tema="educativo"] .aviso--rascunho { background: rgb(255 214 90 / 0.12); border-color: rgb(255 214 90 / 0.5); }
+html[data-tema="educativo"] .quiz-opcao:hover:not(:disabled) { border-color: var(--edu-ciano); background: rgb(95 212 255 / 0.1); }
+html[data-tema="educativo"] .quiz-opcao.correta { border-color: var(--edu-lima); background: rgb(127 240 195 / 0.16); }
+html[data-tema="educativo"] .quiz-opcao.incorreta { border-color: #ff8f86; background: rgb(255 143 134 / 0.14); }
+html[data-tema="educativo"] .regiao-btn[aria-pressed="true"] { background: rgb(95 212 255 / 0.18); border-color: var(--edu-ciano); color: #fff; }
+html[data-tema="educativo"] .etiqueta { background: rgb(95 212 255 / 0.14); color: var(--edu-ciano); }
+html[data-tema="educativo"] summary { color: #fff; }
+html[data-tema="educativo"] .rodape { background: #020c13; border-top: 1px solid var(--borda); }
+html[data-tema="educativo"] .secao--neutra { background: var(--sup-2); }
+html[data-tema="educativo"] .rotulo { color: var(--edu-lima); }
+
+/* ---------- EMERGENCIAL ---------- */
+html[data-tema="emergencial"] {
+  --tema-primaria: var(--eme-vermelho);
+  --tema-secundaria: var(--eme-laranja);
+  --tema-escuro: var(--eme-vermelho-escuro);
+  --tema-claro: var(--eme-vermelho-claro);
+  --tema-claro-2: var(--eme-laranja-claro);
+  --tema-destaque: var(--eme-sol);
+  --pag: var(--eme-creme);
+  --fonte-titulo: var(--fonte-titulo-eme);
+  --marca-fundo: #fff0e6;
+  --marca-linha: #f0cdbd;
+  --marca-tinta: #2a0f0b;
+  --marca-tinta-2: #5c3a33;
+}
+html[data-tema="emergencial"] body { background: var(--eme-creme); font-size: 1.125rem; }
+html[data-tema="emergencial"] h1,
+html[data-tema="emergencial"] h2 { font-weight: 800; letter-spacing: -0.01em; }
+html[data-tema="emergencial"] .cabecalho { background: #fff; border-bottom: 4px solid var(--eme-vermelho); }
+html[data-tema="emergencial"] .nav a[aria-current="page"] { background: var(--eme-vermelho); color: #fff; }
+html[data-tema="emergencial"] .heroi { background: var(--eme-vermelho); }
+html[data-tema="emergencial"] .heroi::before { opacity: 0.18; }
+html[data-tema="emergencial"] .botao--claro { background: var(--eme-sol); color: #2a0805; }
+html[data-tema="emergencial"] .cartao { border: 2px solid var(--marca-linha); border-left: 8px solid var(--eme-vermelho); border-radius: 18px; box-shadow: 0 3px 0 var(--marca-linha); }
+html[data-tema="emergencial"] .fonte-info { background: #fff; border-left-color: var(--eme-laranja); }
+html[data-tema="emergencial"] .rodape { background: var(--eme-vinho); }
+html[data-tema="emergencial"] .rotulo { color: var(--eme-vermelho); }
+html[data-tema="emergencial"] .heroi .rotulo { color: #fff; }
+html[data-tema="emergencial"] .botao--primario { background: var(--eme-vermelho); }
+
+/* ---------- HOME / MARCA ---------- */
+html[data-tema="marca"] .heroi { background: var(--marca-tinta); }

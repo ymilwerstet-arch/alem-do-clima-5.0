@@ -1,0 +1,296 @@
+{
+  "metadata": {
+    "project": "Além do Clima",
+    "version": "1.0",
+    "data_corte": "2026-12-01",
+    "forecast_period": "2026-11 a 2027-01",
+    "forecast_source": "Painel El Niño 2026-2027, Boletim nº 5 (outubro/2026), divulgado pelo INPE em 31/10/2026 e atualizado em 06/11/2026",
+    "forecast_note": "Previsões probabilísticas para médias regionais/trimestrais; não são alertas locais nem garantias de ocorrência. A previsão deve ser substituída quando houver boletim oficial mais recente.",
+    "historical_note": "Padrões históricos típicos não devem ser confundidos com a previsão vigente do trimestre."
+  },
+  "regions": [
+    {
+      "id": "norte",
+      "name": "Norte",
+      "states": [
+        "AC",
+        "AP",
+        "AM",
+        "PA",
+        "RO",
+        "RR",
+        "TO"
+      ],
+      "historical_patterns": [
+        "Em episódios de El Niño, parte da Região Norte, especialmente áreas da Amazônia Legal, pode apresentar redução de chuva em determinadas estações.",
+        "Estação seca mais prolongada, temperaturas elevadas e baixa umidade podem aumentar a vulnerabilidade a incêndios florestais.",
+        "Redução dos níveis dos rios pode afetar navegação, abastecimento, pesca, agricultura e acesso de comunidades ribeirinhas a serviços."
+      ],
+      "current_forecast": {
+        "period": "2026-11 a 2027-01",
+        "precipitation": "Maior probabilidade de chuva abaixo da média em grande parte da região.",
+        "temperature": "Temperaturas tendem a ficar acima da faixa normal, com destaque para o Norte.",
+        "confidence_language": "Tendência/probabilidade regional publicada no Painel El Niño nº 5; não representa previsão municipal."
+      },
+      "possible_impacts": [
+        "Persistência ou agravamento de condições de seca em áreas com chuva abaixo da média",
+        "Pressão sobre níveis de rios e navegabilidade em bacias afetadas",
+        "Maior risco de fogo em condições de seca, calor e baixa umidade",
+        "Impactos no abastecimento, mobilidade e acesso a serviços em comunidades remotas"
+      ],
+      "associated_risks": [
+        "estiagem",
+        "baixa umidade",
+        "incêndios florestais",
+        "calor extremo",
+        "isolamento fluvial"
+      ],
+      "prevention": [
+        "Acompanhar boletins meteorológicos, hidrológicos e alertas locais",
+        "Proteger e economizar água; seguir instruções oficiais sobre potabilidade",
+        "Evitar queimadas e comunicar focos de incêndio às autoridades",
+        "Planejar acesso a água, alimentos, medicamentos e transporte em comunidades ribeirinhas"
+      ],
+      "health": [
+        "Desidratação e doenças relacionadas à água",
+        "Exposição à fumaça e agravamento de problemas respiratórios",
+        "Risco diferenciado para povos indígenas, comunidades tradicionais, crianças, idosos e pessoas com doenças crônicas"
+      ],
+      "sources": [
+        "S1",
+        "S2",
+        "S3"
+      ],
+      "updated_at": "2026-12-01",
+      "valid_until": "2027-01-31",
+      "status": "forecast_snapshot"
+    },
+    {
+      "id": "nordeste",
+      "name": "Nordeste",
+      "states": [
+        "AL",
+        "BA",
+        "CE",
+        "MA",
+        "PB",
+        "PE",
+        "PI",
+        "RN",
+        "SE"
+      ],
+      "historical_patterns": [
+        "O norte do Nordeste pode apresentar maior probabilidade de chuva abaixo da média durante partes do ano em episódios de El Niño.",
+        "Redução de chuva combinada com temperaturas elevadas pode aumentar estresse hídrico, demanda evaporativa e risco de fogo em ecossistemas vulneráveis.",
+        "O comportamento não é uniforme em toda a região; litoral, semiárido e áreas de transição podem responder de maneiras diferentes."
+      ],
+      "current_forecast": {
+        "period": "2026-11 a 2027-01",
+        "precipitation": "Em áreas do Nordeste, predominam condições favoráveis a chuvas abaixo da média; a previsão do boletim não deve ser generalizada para todos os estados/municípios.",
+        "temperature": "Temperaturas acima da média são esperadas em quase todo o país; verificar mapas/boletins regionais para recortes específicos."
+      },
+      "possible_impacts": [
+        "Condições de estiagem em áreas com déficit de chuva",
+        "Pressão sobre reservatórios e disponibilidade hídrica",
+        "Calor e baixa umidade em áreas vulneráveis",
+        "Maior susceptibilidade a incêndios em condições secas"
+      ],
+      "associated_risks": [
+        "seca",
+        "estiagem",
+        "calor extremo",
+        "baixa umidade",
+        "incêndios florestais"
+      ],
+      "prevention": [
+        "Acompanhar situação de reservatórios e orientações de abastecimento locais",
+        "Usar água potável e manter reservatórios limpos e tampados",
+        "Acompanhar alertas de calor e reduzir exposição nos horários mais quentes",
+        "Não realizar queimadas; comunicar focos às autoridades"
+      ],
+      "health": [
+        "Desidratação",
+        "Agravo de doenças crônicas pelo calor",
+        "Doenças relacionadas à água insegura",
+        "Impactos na alimentação e saúde mental em comunidades afetadas pela seca"
+      ],
+      "sources": [
+        "S1",
+        "S2",
+        "S3"
+      ],
+      "updated_at": "2026-12-01",
+      "valid_until": "2027-01-31",
+      "status": "forecast_snapshot"
+    },
+    {
+      "id": "centro-oeste",
+      "name": "Centro-Oeste",
+      "states": [
+        "DF",
+        "GO",
+        "MT",
+        "MS"
+      ],
+      "historical_patterns": [
+        "A correlação entre El Niño/La Niña e chuva no Centro-Oeste é menos consistente do que em algumas outras regiões.",
+        "Temperaturas elevadas, especialmente na primavera e no verão, podem reduzir a umidade relativa e elevar risco de queimadas.",
+        "Em alguns episódios fortes, partes de Mato Grosso do Sul e Goiás podem apresentar maior regularidade de chuva no verão/outono, enquanto áreas do norte regional podem ter maior irregularidade."
+      ],
+      "current_forecast": {
+        "period": "2026-11 a 2027-01",
+        "precipitation": "O boletim indica condições mais favoráveis a chuva acima da média em partes da região e abaixo da média em outras partes. Não colorir toda a região com uma única tendência.",
+        "temperature": "Temperaturas acima da média em grande parte do país são previstas; consultar a previsão regional detalhada antes de exibir subdivisões."
+      },
+      "possible_impacts": [
+        "Calor e baixa umidade em partes da região",
+        "Maior risco de fogo em condições secas",
+        "Distribuição irregular da chuva com diferenças intra-regionais"
+      ],
+      "associated_risks": [
+        "calor extremo",
+        "baixa umidade",
+        "incêndios florestais",
+        "chuva intensa localizada"
+      ],
+      "prevention": [
+        "Acompanhar alertas de calor, chuva e incêndio",
+        "Evitar queimadas e comunicar focos",
+        "Proteger água e reduzir exposição à fumaça",
+        "Em temporais, seguir orientações de proteção contra raios e ventos"
+      ],
+      "health": [
+        "Desidratação e agravamento de doenças cardiovasculares/respiratórias pelo calor",
+        "Exposição à fumaça de incêndios",
+        "Riscos relacionados à água em áreas com chuva intensa/inundação"
+      ],
+      "sources": [
+        "S1",
+        "S2",
+        "S3"
+      ],
+      "updated_at": "2026-12-01",
+      "valid_until": "2027-01-31",
+      "status": "forecast_snapshot"
+    },
+    {
+      "id": "sudeste",
+      "name": "Sudeste",
+      "states": [
+        "ES",
+        "MG",
+        "RJ",
+        "SP"
+      ],
+      "historical_patterns": [
+        "Os impactos do El Niño sobre a chuva no Sudeste são variáveis e dependem da interação com outros sistemas atmosféricos.",
+        "Algumas áreas de São Paulo, Rio de Janeiro e Minas Gerais podem ter anomalias positivas de chuva em determinados cenários, enquanto outras podem enfrentar veranicos/estiagem.",
+        "Temperaturas médias mais elevadas e episódios de calor mais frequentes/prolongados podem ocorrer, especialmente na primavera e no verão."
+      ],
+      "current_forecast": {
+        "period": "2026-11 a 2027-01",
+        "precipitation": "Maior probabilidade de chuva acima da média em partes do Sudeste; a tendência é regional e não deve ser atribuída igualmente a todos os estados.",
+        "temperature": "Temperaturas acima da faixa normal em quase todo o Brasil, segundo o boletim."
+      },
+      "possible_impacts": [
+        "Calor e ondas de calor",
+        "Chuva intensa em áreas com tendência positiva",
+        "Alagamentos, inundações e deslizamentos onde houver chuva intensa e exposição local"
+      ],
+      "associated_risks": [
+        "calor extremo",
+        "chuva intensa",
+        "alagamentos",
+        "inundações",
+        "deslizamentos",
+        "temporais"
+      ],
+      "prevention": [
+        "Acompanhar alertas municipais e meteorológicos",
+        "Conhecer rotas de saída e áreas de risco",
+        "Manter calhas/ralos desobstruídos sem entrar em locais perigosos",
+        "Em calor extremo, hidratar-se e reduzir exposição ao sol"
+      ],
+      "health": [
+        "Desidratação e agravamento de doenças crônicas",
+        "Riscos de doenças associadas a água contaminada após enchentes",
+        "Impactos psicossociais em famílias deslocadas"
+      ],
+      "sources": [
+        "S1",
+        "S2",
+        "S3"
+      ],
+      "updated_at": "2026-12-01",
+      "valid_until": "2027-01-31",
+      "status": "forecast_snapshot"
+    },
+    {
+      "id": "sul",
+      "name": "Sul",
+      "states": [
+        "PR",
+        "RS",
+        "SC"
+      ],
+      "historical_patterns": [
+        "Em episódios de El Niño, a Região Sul frequentemente apresenta maior probabilidade de chuva acima da média.",
+        "O aumento de precipitação pode elevar risco de cheias e inundações, dependendo das condições de bacias, solo, drenagem e chuva local.",
+        "O comportamento de temperatura varia; não se deve presumir calor uniforme em todos os estados e períodos."
+      ],
+      "current_forecast": {
+        "period": "2026-11 a 2027-01",
+        "precipitation": "Maior probabilidade de chuvas acima da média na Região Sul.",
+        "temperature": "O boletim aponta tendência de temperaturas abaixo da média no Rio Grande do Sul; não generalizar essa tendência automaticamente para Paraná e Santa Catarina."
+      },
+      "possible_impacts": [
+        "Elevação de níveis de rios em bacias afetadas",
+        "Cheias e inundações",
+        "Chuvas intensas e deslizamentos em áreas suscetíveis",
+        "Interrupção de transporte, energia e serviços em eventos severos"
+      ],
+      "associated_risks": [
+        "chuva intensa",
+        "cheias",
+        "inundações",
+        "enxurradas",
+        "deslizamentos",
+        "vendavais",
+        "temporais"
+      ],
+      "prevention": [
+        "Conhecer histórico de inundação e áreas de risco",
+        "Acompanhar níveis de rios e alertas da Defesa Civil",
+        "Planejar rotas de saída e ponto de encontro",
+        "Não atravessar ruas ou pontes inundadas",
+        "Observar sinais de movimentação de encostas e sair ao primeiro sinal de risco"
+      ],
+      "health": [
+        "Ferimentos e afogamentos em inundações",
+        "Leptospirose e outras doenças após contato com água/lama contaminada",
+        "Impactos à saúde mental e interrupção de serviços de saúde"
+      ],
+      "sources": [
+        "S1",
+        "S2",
+        "S3"
+      ],
+      "updated_at": "2026-12-01",
+      "valid_until": "2027-01-31",
+      "status": "forecast_snapshot"
+    }
+  ],
+  "sources_index": {
+    "S1": "INPE/MIDR, Painel El Niño 2026-2027, Boletim nº 5, outubro/2026; divulgação 31/10/2026, atualização 06/11/2026: https://www.gov.br/inpe/pt-br/assuntos/ultimas-noticias/painel-el-nino-2026-2027-quinto-boletim-sobre-o-monitoramento-do-fenomeno-no-brasil-e-publicado",
+    "S2": "INMET, Nota Técnica conjunta El Niño 2026, abril/2026: https://portal.inmet.gov.br/uploads/notastecnicas/NotaTecnicaConjuntaElNino2026_INPEINMETFuncemeCENSIPAM.pdf",
+    "S3": "Ministério da Saúde, El Niño e impactos na saúde: https://www.gov.br/saude/pt-br/assuntos/saude-de-a-a-z/e/el-nino"
+  },
+  "display_rules": [
+    "Exibir sempre período de previsão e data de atualização.",
+    "Diferenciar seção 'padrões históricos' de seção 'previsão vigente'.",
+    "Não usar os dados regionais como alerta em tempo real.",
+    "Não converter tendências trimestrais em previsões municipais.",
+    "Não usar uma cor de risco única para toda a região sem sub-região/fonte.",
+    "Quando validade expirar, sinalizar 'previsão desatualizada' e ocultar como informação atual."
+  ]
+}

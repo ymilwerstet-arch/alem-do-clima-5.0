@@ -1,0 +1,485 @@
+{
+  "metadata": {
+    "title": "Quiz de prevenção — Além do Clima",
+    "version": "1.0",
+    "data_corte": "2026-12-01",
+    "language": "pt-BR",
+    "instructions": "Questões educativas. Em uma emergência real, siga os alertas e as instruções da Defesa Civil e dos serviços de emergência locais.",
+    "scoring": {
+      "correct": 1,
+      "incorrect": 0
+    },
+    "source_policy": "Cada pergunta referencia fontes institucionais. Não alterar a orientação de segurança sem validação editorial."
+  },
+  "questions": [
+    {
+      "id": "Q01",
+      "category": "chuva_intensa",
+      "scenario": "A previsão oficial indica chuva intensa para a sua região. Você mora em uma área que costuma alagar.",
+      "question": "Qual é a melhor preparação?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Acompanhar alertas oficiais, conhecer a rota segura e deixar documentos essenciais protegidos e acessíveis.",
+          "is_correct": true,
+          "feedback": "Correto. Preparação antecipada e informação oficial ajudam a reduzir a exposição ao risco."
+        },
+        {
+          "id": "B",
+          "text": "Esperar a água começar a entrar para decidir o que fazer.",
+          "is_correct": false,
+          "feedback": "Esperar pode reduzir o tempo disponível para sair com segurança. Planeje antes e siga os alertas."
+        },
+        {
+          "id": "C",
+          "text": "Deixar objetos importantes no chão para facilitar a retirada depois.",
+          "is_correct": false,
+          "feedback": "Em área sujeita a inundação, documentos e itens essenciais devem ficar protegidos e acessíveis."
+        }
+      ],
+      "correct_option": "A",
+      "explanation": "O MIDR recomenda conhecer a área de risco, proteger documentos e acompanhar informações oficiais antes de chuvas intensas.",
+      "source_ids": [
+        "R1"
+      ]
+    },
+    {
+      "id": "Q02",
+      "category": "inundacao",
+      "scenario": "Você está de carro e encontra uma rua coberta por água após uma chuva forte.",
+      "question": "O que deve fazer?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Atravessar devagar se o carro for alto.",
+          "is_correct": false,
+          "feedback": "Mesmo veículos altos podem ser arrastados ou sofrer pane; a profundidade e a força da água podem ser enganosas."
+        },
+        {
+          "id": "B",
+          "text": "Não atravessar; procurar uma rota segura sem se aproximar da área inundada e seguir as orientações oficiais.",
+          "is_correct": true,
+          "feedback": "Correto. Nunca atravesse ruas ou pontes inundadas, mesmo de carro."
+        },
+        {
+          "id": "C",
+          "text": "Seguir outro veículo que esteja atravessando.",
+          "is_correct": false,
+          "feedback": "A presença de outro veículo não torna a travessia segura."
+        }
+      ],
+      "correct_option": "B",
+      "explanation": "A água pode esconder buracos, bueiros e correnteza. A recomendação oficial é não atravessar trechos inundados.",
+      "source_ids": [
+        "R2",
+        "R3"
+      ]
+    },
+    {
+      "id": "Q03",
+      "category": "enxurrada",
+      "scenario": "Durante uma chuva muito forte, a água começa a correr rapidamente pela rua em direção a uma área baixa.",
+      "question": "Qual atitude é mais segura?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Afastar-se da correnteza e seguir para um local seguro indicado pelas autoridades.",
+          "is_correct": true,
+          "feedback": "Correto. Enxurradas podem se formar rapidamente e arrastar pessoas e veículos."
+        },
+        {
+          "id": "B",
+          "text": "Tentar atravessar antes que a água aumente.",
+          "is_correct": false,
+          "feedback": "A correnteza pode aumentar rapidamente e derrubar ou arrastar pessoas."
+        },
+        {
+          "id": "C",
+          "text": "Ficar perto da ponte para observar o nível da água.",
+          "is_correct": false,
+          "feedback": "Pontes e margens podem se tornar perigosas durante enxurradas."
+        }
+      ],
+      "correct_option": "A",
+      "explanation": "A enxurrada tem alta energia e pode surgir em poucos minutos. Não tente atravessá-la nem se aproxime para observar.",
+      "source_ids": [
+        "R4"
+      ]
+    },
+    {
+      "id": "Q04",
+      "category": "deslizamento",
+      "scenario": "Após vários dias de chuva, você percebe rachaduras novas no terreno e uma árvore inclinada perto de sua casa.",
+      "question": "O que fazer?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Esperar para ver se as rachaduras aumentam.",
+          "is_correct": false,
+          "feedback": "Sinais de movimentação do terreno exigem ação imediata, não observação prolongada."
+        },
+        {
+          "id": "B",
+          "text": "Sair da área ameaçada em segurança, avisar a Defesa Civil e alertar vizinhos sem se expor.",
+          "is_correct": true,
+          "feedback": "Correto. Rachaduras e árvores inclinadas podem indicar movimentação do terreno."
+        },
+        {
+          "id": "C",
+          "text": "Entrar na encosta para verificar a origem da rachadura.",
+          "is_correct": false,
+          "feedback": "Aproximar-se pode colocar você em risco. Não investigue a encosta."
+        }
+      ],
+      "correct_option": "B",
+      "explanation": "O MIDR orienta sair imediatamente ao identificar sinais de movimentação do terreno e avisar as autoridades.",
+      "source_ids": [
+        "R5"
+      ]
+    },
+    {
+      "id": "Q05",
+      "category": "deslizamento",
+      "scenario": "Ocorreu um deslizamento próximo à sua rua. A área ainda está isolada.",
+      "question": "Quando é seguro retornar?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Quando a chuva parar.",
+          "is_correct": false,
+          "feedback": "A chuva cessar não significa que o terreno está estável."
+        },
+        {
+          "id": "B",
+          "text": "Quando outras pessoas começarem a voltar.",
+          "is_correct": false,
+          "feedback": "A atitude de outras pessoas não substitui a avaliação técnica."
+        },
+        {
+          "id": "C",
+          "text": "Somente depois da liberação da Defesa Civil ou órgão competente.",
+          "is_correct": true,
+          "feedback": "Correto. Não entre nem retorne a área de deslizamento sem liberação."
+        }
+      ],
+      "correct_option": "C",
+      "explanation": "A área pode continuar instável mesmo depois do movimento inicial.",
+      "source_ids": [
+        "R5"
+      ]
+    },
+    {
+      "id": "Q06",
+      "category": "vendaval",
+      "scenario": "Um alerta informa risco de vendaval. Há objetos soltos no quintal.",
+      "question": "Qual ação preventiva é recomendada antes do evento?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Recolher ou fixar objetos soltos e acompanhar as orientações oficiais.",
+          "is_correct": true,
+          "feedback": "Correto. Objetos soltos podem ser lançados pelo vento."
+        },
+        {
+          "id": "B",
+          "text": "Deixar objetos no alto para evitar que molhem.",
+          "is_correct": false,
+          "feedback": "Objetos em locais altos podem cair ou ser arremessados."
+        },
+        {
+          "id": "C",
+          "text": "Ficar na rua para observar a chegada do vento.",
+          "is_correct": false,
+          "feedback": "Evite exposição desnecessária; procure abrigo seguro quando a tempestade se aproximar."
+        }
+      ],
+      "correct_option": "A",
+      "explanation": "A Defesa Civil recomenda recolher objetos que possam cair ou ser lançados e manter a estrutura da casa em boas condições.",
+      "source_ids": [
+        "R6"
+      ]
+    },
+    {
+      "id": "Q07",
+      "category": "raios_temporais",
+      "scenario": "Você está em um campo aberto e começa uma tempestade com raios.",
+      "question": "Qual é a atitude mais segura?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Ficar perto de uma árvore isolada.",
+          "is_correct": false,
+          "feedback": "Árvores isoladas são locais perigosos durante tempestades com raios."
+        },
+        {
+          "id": "B",
+          "text": "Procurar abrigo em uma construção fechada e segura, afastando-se de áreas abertas e objetos metálicos.",
+          "is_correct": true,
+          "feedback": "Correto. Procure abrigo fechado e permaneça até a tempestade passar."
+        },
+        {
+          "id": "C",
+          "text": "Permanecer na água até a chuva diminuir.",
+          "is_correct": false,
+          "feedback": "Não permaneça em rios, piscinas ou praias durante tempestades com raios."
+        }
+      ],
+      "correct_option": "B",
+      "explanation": "A Defesa Civil recomenda abrigo em edifício seguro e afastamento de árvores, água, áreas abertas e estruturas metálicas.",
+      "source_ids": [
+        "R7"
+      ]
+    },
+    {
+      "id": "Q08",
+      "category": "calor_extremo",
+      "scenario": "A cidade está sob alerta de calor intenso. Uma pessoa idosa da família pretende fazer uma atividade física ao ar livre no meio da tarde.",
+      "question": "Qual é a melhor orientação preventiva?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Manter a atividade no horário mais quente para terminar mais rápido.",
+          "is_correct": false,
+          "feedback": "O calor aumenta o risco de desidratação e complicações, especialmente em pessoas idosas."
+        },
+        {
+          "id": "B",
+          "text": "Adiar ou mudar a atividade para horário mais fresco, reduzir exposição ao sol e manter hidratação adequada.",
+          "is_correct": true,
+          "feedback": "Correto. Evite exposição prolongada ao sol e redobre o cuidado com pessoas idosas."
+        },
+        {
+          "id": "C",
+          "text": "Evitar beber água para não interromper a atividade.",
+          "is_correct": false,
+          "feedback": "A hidratação é importante, salvo restrição médica individual."
+        }
+      ],
+      "correct_option": "B",
+      "explanation": "O Ministério da Saúde recomenda hidratação frequente, evitar exposição prolongada ao sol e atenção especial a pessoas idosas.",
+      "source_ids": [
+        "R8"
+      ]
+    },
+    {
+      "id": "Q09",
+      "category": "saude_pos_enchente",
+      "scenario": "Depois de uma inundação, uma pessoa percebeu que alimentos e medicamentos ficaram em contato com a água da enchente.",
+      "question": "O que deve fazer?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Consumir normalmente se a embalagem parecer limpa.",
+          "is_correct": false,
+          "feedback": "A água pode contaminar alimentos e medicamentos mesmo quando a embalagem parece intacta."
+        },
+        {
+          "id": "B",
+          "text": "Descartar alimentos e medicamentos atingidos e seguir as orientações sanitárias.",
+          "is_correct": true,
+          "feedback": "Correto. Não consuma itens que tiveram contato com água de enchente."
+        },
+        {
+          "id": "C",
+          "text": "Lavar rapidamente e consumir sem consultar orientação.",
+          "is_correct": false,
+          "feedback": "A limpeza superficial não garante segurança."
+        }
+      ],
+      "correct_option": "B",
+      "explanation": "O Ministério da Saúde orienta descartar alimentos e medicamentos que tiveram contato com água de inundação.",
+      "source_ids": [
+        "R9"
+      ]
+    },
+    {
+      "id": "Q10",
+      "category": "alertas",
+      "scenario": "Você quer receber avisos da Defesa Civil por SMS para o endereço onde mora.",
+      "question": "Como fazer o cadastro nacional por SMS?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Enviar o CEP por SMS para 40199.",
+          "is_correct": true,
+          "feedback": "Correto. O cadastro por SMS é feito enviando o CEP para 40199."
+        },
+        {
+          "id": "B",
+          "text": "Enviar o número do CPF para 199.",
+          "is_correct": false,
+          "feedback": "Esse não é o procedimento de cadastro divulgado pelo MIDR."
+        },
+        {
+          "id": "C",
+          "text": "Baixar um aplicativo não oficial.",
+          "is_correct": false,
+          "feedback": "Use os canais oficiais da Defesa Civil."
+        }
+      ],
+      "correct_option": "A",
+      "explanation": "O MIDR informa que o cadastro é feito enviando o CEP para 40199. O Defesa Civil Alerta por Cell Broadcast não exige cadastro prévio em aparelhos compatíveis.",
+      "source_ids": [
+        "R10"
+      ]
+    },
+    {
+      "id": "Q11",
+      "category": "protocolo_comunitario",
+      "scenario": "Moradores querem criar um protocolo comunitário para reduzir riscos de desastres no bairro.",
+      "question": "Qual sequência de trabalho é recomendada no guia do MMA/Cemaden?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Comprar equipamentos, divulgar o projeto e encerrar as atividades.",
+          "is_correct": false,
+          "feedback": "O protocolo exige diagnóstico participativo e definição de ações concretas, não apenas aquisição de itens."
+        },
+        {
+          "id": "B",
+          "text": "Preparar o terreno, realizar diagnóstico do território e construir o protocolo comunitário.",
+          "is_correct": true,
+          "feedback": "Correto. Essas são as três etapas pedagógicas descritas no guia."
+        },
+        {
+          "id": "C",
+          "text": "Escolher uma pessoa para decidir tudo sem consulta aos moradores.",
+          "is_correct": false,
+          "feedback": "O guia valoriza participação ativa, conhecimento local e distribuição de responsabilidades."
+        }
+      ],
+      "correct_option": "B",
+      "explanation": "O guia organiza o processo em sensibilização/memória local, diagnóstico do território e construção do protocolo.",
+      "source_ids": [
+        "R11"
+      ]
+    },
+    {
+      "id": "Q12",
+      "category": "mochila_emergencia",
+      "scenario": "Sua família está preparando uma mochila para uma possível evacuação.",
+      "question": "Qual conjunto de itens corresponde às recomendações oficiais consultadas?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Documentos protegidos, água, roupas, medicamentos de uso contínuo, lanterna, pilhas e celular/carregador.",
+          "is_correct": true,
+          "feedback": "Correto. São itens contemplados nos materiais de plano familiar e kit de emergência."
+        },
+        {
+          "id": "B",
+          "text": "Somente roupas e objetos de valor.",
+          "is_correct": false,
+          "feedback": "Uma mochila deve priorizar itens essenciais para comunicação, saúde, hidratação e identificação."
+        },
+        {
+          "id": "C",
+          "text": "Itens pesados e objetos que dificultem a mobilidade.",
+          "is_correct": false,
+          "feedback": "O kit deve ser transportável e adequado às necessidades da família."
+        }
+      ],
+      "correct_option": "A",
+      "explanation": "Os materiais da Defesa Civil incluem documentos, água/alimentos, roupas, remédios, lanterna/pilhas, rádio e meios de comunicação.",
+      "source_ids": [
+        "R12",
+        "R13"
+      ]
+    },
+    {
+      "id": "Q13",
+      "category": "el_nino_ciencia",
+      "scenario": "Uma notícia afirma que o El Niño garante enchentes em todo o Sul do Brasil.",
+      "question": "Qual avaliação é cientificamente mais adequada?",
+      "options": [
+        {
+          "id": "A",
+          "text": "A afirmação está correta: todo El Niño causa enchentes em todos os municípios do Sul.",
+          "is_correct": false,
+          "feedback": "A afirmação é determinística e generaliza um padrão regional."
+        },
+        {
+          "id": "B",
+          "text": "El Niño pode aumentar a probabilidade de chuva acima da média em partes do Sul, mas o risco local depende de outros fatores e de alertas específicos.",
+          "is_correct": true,
+          "feedback": "Correto. Tendência climática não é garantia de evento local."
+        },
+        {
+          "id": "C",
+          "text": "El Niño não tem relação com padrões de chuva.",
+          "is_correct": false,
+          "feedback": "O fenômeno pode alterar padrões de circulação e probabilidades de precipitação."
+        }
+      ],
+      "correct_option": "B",
+      "explanation": "As instituições descrevem tendências probabilísticas e ressaltam que a intensidade/distribuição depende da evolução oceânica-atmosférica e de fatores regionais.",
+      "source_ids": [
+        "R14",
+        "R15"
+      ]
+    },
+    {
+      "id": "Q14",
+      "category": "saude_calor",
+      "scenario": "Durante uma onda de calor, uma criança e uma pessoa idosa passam parte do dia em casa sem ventilação adequada.",
+      "question": "Qual cuidado é importante?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Aumentar a exposição ao sol para acostumar o corpo.",
+          "is_correct": false,
+          "feedback": "A exposição prolongada ao calor aumenta o risco de desidratação e complicações."
+        },
+        {
+          "id": "B",
+          "text": "Buscar ambiente mais fresco, oferecer água com frequência quando apropriado e observar sinais de mal-estar.",
+          "is_correct": true,
+          "feedback": "Correto. Crianças e idosos exigem atenção especial durante calor extremo."
+        },
+        {
+          "id": "C",
+          "text": "Deixar a criança sozinha dentro de um veículo com janelas fechadas.",
+          "is_correct": false,
+          "feedback": "Nunca deixe crianças sozinhas em veículos."
+        }
+      ],
+      "correct_option": "B",
+      "explanation": "O Ministério da Saúde identifica crianças e idosos como grupos mais suscetíveis aos efeitos do calor.",
+      "source_ids": [
+        "R8"
+      ]
+    },
+    {
+      "id": "Q15",
+      "category": "comunicacao_comunitaria",
+      "scenario": "Durante uma emergência, circula em um grupo de mensagens um áudio sem fonte dizendo que todos devem sair imediatamente por uma rota não confirmada.",
+      "question": "Qual atitude ajuda a evitar riscos e desinformação?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Repassar o áudio para todos os grupos rapidamente.",
+          "is_correct": false,
+          "feedback": "Mensagens não oficiais podem ser falsas e gerar pânico."
+        },
+        {
+          "id": "B",
+          "text": "Verificar os canais oficiais e compartilhar apenas alertas confirmados, seguindo as instruções da Defesa Civil.",
+          "is_correct": true,
+          "feedback": "Correto. Use canais oficiais e não repasse mensagens não verificadas."
+        },
+        {
+          "id": "C",
+          "text": "Ignorar todos os alertas, inclusive os oficiais.",
+          "is_correct": false,
+          "feedback": "Alertas oficiais devem ser lidos e seguidos."
+        }
+      ],
+      "correct_option": "B",
+      "explanation": "As recomendações federais orientam acompanhar canais oficiais e não disseminar mensagens não verificadas.",
+      "source_ids": [
+        "R1",
+        "R10"
+      ]
+    }
+  ]
+}

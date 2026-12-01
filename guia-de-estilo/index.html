@@ -1,0 +1,203 @@
+<!doctype html>
+<html lang="pt-BR" data-tema="educativo">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Guia de estilo | Além do Clima</title>
+  <meta name="description" content="Cores, tipografia e componentes da identidade visual do Além do Clima.">
+  <meta name="theme-color" content="#0a5aa8">
+  <link rel="canonical" href="https://alem-do-clima.vercel.app/guia-de-estilo/">
+  <link rel="icon" href="../assets/img/favicon.svg" type="image/svg+xml">
+  <link rel="apple-touch-icon" href="../assets/img/apple-touch-icon.png">
+  <link rel="manifest" href="../manifest.webmanifest">
+
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="pt_BR">
+  <meta property="og:site_name" content="Além do Clima">
+  <meta property="og:title" content="Guia de estilo | Além do Clima">
+  <meta property="og:description" content="Cores, tipografia e componentes da identidade visual do Além do Clima.">
+  <meta property="og:url" content="https://alem-do-clima.vercel.app/guia-de-estilo/">
+  <meta property="og:image" content="https://alem-do-clima.vercel.app/assets/img/og.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta name="twitter:card" content="summary_large_image">
+
+  <link rel="stylesheet" href="../assets/css/tokens.css">
+  <link rel="stylesheet" href="../assets/css/temas.css">
+  <link rel="stylesheet" href="../assets/css/base.css">
+  <link rel="stylesheet" href="../assets/css/componentes.css">
+  <script defer src="../assets/js/main.js"></script>
+</head>
+<body>
+  <a class="pular" href="#conteudo">Pular para o conteúdo</a>
+
+  <header class="cabecalho">
+    <div class="container cabecalho__interno">
+      <a class="marca" href="../index.html" aria-label="Além do Clima — página inicial">
+        <img src="../assets/img/logo.svg" alt="" width="40" height="40">
+        <span>Além do Clima<small>Educação e prevenção</small></span>
+      </a>
+      <nav class="nav" aria-label="Principal">
+        <ul><li><a href="../index.html">Início</a></li><li><a href="../educativo/index.html">Aprender</a></li><li><a href="../emergencial/index.html">Emergências</a></li><li><a href="../mapa/index.html">Mapa</a></li><li><a href="../quiz/index.html">Quiz</a></li><li><a href="../guia/index.html">Guia PDF</a></li><li><a href="../faq/index.html">Dúvidas</a></li></ul>
+      </nav>
+      <a class="botao botao--ajuda" href="../ajuda/index.html">Precisa de ajuda?</a>
+      <button class="menu-botao" type="button" data-menu-botao aria-expanded="false" aria-controls="menu-movel">
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
+        Menu
+      </button>
+    </div>
+    <nav class="nav-movel" id="menu-movel" data-aberto="false" aria-label="Principal (celular)">
+      <div class="container"><ul><li><a href="../index.html">Início</a></li><li><a href="../educativo/index.html">Aprender</a></li><li><a href="../emergencial/index.html">Emergências</a></li><li><a href="../mapa/index.html">Mapa</a></li><li><a href="../quiz/index.html">Quiz</a></li><li><a href="../guia/index.html">Guia PDF</a></li><li><a href="../faq/index.html">Dúvidas</a></li></ul></div>
+    </nav>
+  </header>
+
+  <main id="conteudo" tabindex="-1">
+<section class="heroi heroi--compacto fundo-escuro">
+  <div class="container">
+    <span class="rotulo">Identidade visual</span>
+    <h1>Guia de estilo</h1>
+    <p class="lead">Página interna para conferir cores, tipografia e componentes. Duas áreas com paletas próprias, uma marca compartilhada.</p>
+  </div>
+</section>
+
+<section class="secao">
+  <div class="container">
+    <h2>Uma marca, duas experiências</h2>
+    <p>O logotipo, o rodapé, a forma dos botões (pílula), o foco visível e as regras de acessibilidade são iguais nas duas áreas. O que muda é a atmosfera, a tipografia e a composição.</p>
+    <div class="grade grade--2">
+      <div class="figura">
+        <h3>Educativo: imersivo e científico</h3>
+        <p>Fundo escuro em camadas, superfícies de vidro, ciano e verde-água como luz. Títulos grandes e justos, dados em fonte monoespaçada, ilustrações de fenômenos e mapas.</p>
+        <ul class="indicadores"><li>Pacífico tropical</li><li>5 regiões</li><li>15 perguntas</li></ul>
+        <div class="amostras" style="margin-top:1rem"><div class="amostra"><i style="background:#04141f"></i><span><b>Abismo</b>#04141F</span></div><div class="amostra"><i style="background:#5fd4ff"></i><span><b>Ciano</b>#5FD4FF</span></div><div class="amostra"><i style="background:#7ff0c3"></i><span><b>Verde-água</b>#7FF0C3</span></div></div>
+      </div>
+      <div class="figura" style="background:#fff5ee;color:#2a0f0b">
+        <h3 style="font-family:var(--fonte-titulo-eme);color:#2a0f0b">Emergencial: direto e acolhedor</h3>
+        <p style="color:#5c3a33">Fundo creme, vermelho forte e tarja laranja. Fonte arredondada e pesada, pictogramas grandes, três momentos (antes, durante, depois) e botões de ligar sempre à mão.</p>
+        <span class="tarja" style="font-size:1.6rem">Saiba como agir.</span>
+        <div class="amostras" style="margin-top:1rem"><div class="amostra"><i style="background:#fff5ee"></i><span><b>Creme</b>#FFF5EE</span></div><div class="amostra"><i style="background:#ffb020"></i><span><b>Sol</b>#FFB020</span></div><div class="amostra"><i style="background:#4a0d09"></i><span><b>Vinho</b>#4A0D09</span></div></div>
+      </div>
+    </div>
+    <h3 style="margin-top:2rem">Biblioteca de ilustrações</h3>
+    <p>Arquivos em <code>assets/img/ilustracoes/</code>, separados por área. Cada ilustração precisa ensinar algo: diagrama do Pacífico, globo com correntes, mochila de emergência.</p>
+    <div class="grade grade--3">
+      <figure class="figura"><img src="../assets/img/ilustracoes/educativo/globo.svg" alt="Globo terrestre com correntes" width="400" height="400"><figcaption>educativo/globo.svg</figcaption></figure>
+      <figure class="figura"><img src="../assets/img/ilustracoes/educativo/nino-nina.svg" alt="Diagrama do Pacífico com El Niño e La Niña" width="640" height="520"><figcaption>educativo/nino-nina.svg</figcaption></figure>
+      <figure class="figura" style="background:#b3261e"><img src="../assets/img/ilustracoes/emergencial/mochila.svg" alt="Mochila de emergência" width="300" height="320" style="max-width:12rem;margin:auto"><figcaption style="color:#fff">emergencial/mochila.svg</figcaption></figure>
+    </div>
+  </div>
+</section>
+<section class="secao">
+  <div class="container">
+    <h2>Marca (compartilhada)</h2>
+    <div class="amostras">
+      <div class="amostra"><i style="background:#0b1f33"></i><span><b>Tinta</b>#0B1F33</span></div>
+      <div class="amostra"><i style="background:#35495e"></i><span><b>Tinta 2</b>#35495E</span></div>
+      <div class="amostra"><i style="background:#f5f8fb"></i><span><b>Fundo</b>#F5F8FB</span></div>
+      <div class="amostra"><i style="background:#d5dfe9"></i><span><b>Linha</b>#D5DFE9</span></div>
+    </div>
+
+    <h2 style="margin-top:2.5rem">Área educativa — azul e verde</h2>
+    <div class="amostras">
+      <div class="amostra"><i style="background:#0a5aa8"></i><span><b>Azul</b>#0A5AA8</span></div>
+      <div class="amostra"><i style="background:#06365f"></i><span><b>Azul escuro</b>#06365F</span></div>
+      <div class="amostra"><i style="background:#0b7a5a"></i><span><b>Verde</b>#0B7A5A</span></div>
+      <div class="amostra"><i style="background:#e3f0fb"></i><span><b>Azul claro</b>#E3F0FB</span></div>
+      <div class="amostra"><i style="background:#d9f2e9"></i><span><b>Verde claro</b>#D9F2E9</span></div>
+      <div class="amostra"><i style="background:#14b88a"></i><span><b>Destaque</b>#14B88A</span></div>
+    </div>
+
+    <h2 style="margin-top:2.5rem">Área emergencial — vermelho e laranja</h2>
+    <div class="amostras">
+      <div class="amostra"><i style="background:#b3261e"></i><span><b>Vermelho</b>#B3261E</span></div>
+      <div class="amostra"><i style="background:#6e130e"></i><span><b>Vermelho escuro</b>#6E130E</span></div>
+      <div class="amostra"><i style="background:#c2410c"></i><span><b>Laranja</b>#C2410C</span></div>
+      <div class="amostra"><i style="background:#fde8e6"></i><span><b>Vermelho claro</b>#FDE8E6</span></div>
+      <div class="amostra"><i style="background:#ffe9d9"></i><span><b>Laranja claro</b>#FFE9D9</span></div>
+      <div class="amostra"><i style="background:#ff7a2f"></i><span><b>Destaque</b>#FF7A2F</span></div>
+    </div>
+
+    <h2 style="margin-top:2.5rem">Regiões do mapa</h2>
+    <div class="amostras">
+      <div class="amostra"><i style="background:#0f8a6d"></i><span><b>Norte</b>#0F8A6D</span></div>
+      <div class="amostra"><i style="background:#d97706"></i><span><b>Nordeste</b>#D97706</span></div>
+      <div class="amostra"><i style="background:#7a5cc7"></i><span><b>Centro-Oeste</b>#7A5CC7</span></div>
+      <div class="amostra"><i style="background:#0a5aa8"></i><span><b>Sudeste</b>#0A5AA8</span></div>
+      <div class="amostra"><i style="background:#0e7490"></i><span><b>Sul</b>#0E7490</span></div>
+    </div>
+
+    <h2 style="margin-top:2.5rem">Tipografia</h2>
+    <p style="font-size:var(--titulo-1);font-weight:800;line-height:1.1;margin-bottom:.5rem">Título 1 — Além do Clima</p>
+    <p style="font-size:var(--titulo-2);font-weight:750;line-height:1.15;margin-bottom:.5rem">Título 2 — Entenda o El Niño</p>
+    <p style="font-size:var(--titulo-3);font-weight:700;margin-bottom:.5rem">Título 3 — Como agir antes</p>
+    <p>Texto de leitura em 17px com entrelinha generosa. As fontes são as do próprio aparelho, o que deixa o site rápido e disponível mesmo com conexão fraca.</p>
+    <p><span style="font-family:var(--fonte-dados)">Dados e telefones: 199 · 193 · 192 · 28/11/2026</span></p>
+
+    <h2 style="margin-top:2.5rem">Botões</h2>
+    <p>
+      <a class="botao botao--primario" href="#">Primário</a>
+      <a class="botao botao--contorno" href="#">Contorno</a>
+      <a class="botao botao--ajuda" href="#">Precisa de ajuda?</a>
+    </p>
+
+    <h2 style="margin-top:2.5rem">Cartões e fonte da informação</h2>
+    <div class="grade grade--3">
+      <a class="cartao" href="#"><span class="cartao__icone"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2 8c3-3 5-3 8 0s5 3 8 0l4-2M2 15c3-3 5-3 8 0s5 3 8 0l4-2"/></svg></span><h3>Cartão interativo</h3><p>Sobe levemente ao passar o mouse ou focar com o teclado.</p><span class="cartao__seta">Saiba mais →</span></a>
+      <div class="telefone"><span class="telefone__numero">199</span><h3>Defesa Civil</h3><p>Cartão de telefone.</p><a class="botao botao--ajuda" href="#">Ligar</a></div>
+      <div class="aviso"><div><strong>Aviso informativo</strong>Usado para observações importantes.</div></div>
+    </div>
+    <dl class="fonte-info">
+      <div><dt>Fonte oficial</dt><dd>Nome do órgão</dd></div>
+      <div><dt>Atualizado em</dt><dd>dd/mm/aaaa</dd></div>
+      <div><dt>Válido até</dt><dd>dd/mm/aaaa</dd></div>
+    </dl>
+
+    <h2 style="margin-top:2.5rem">Acessibilidade</h2>
+    <ul>
+      <li>Contraste mínimo de 4,5:1 em todos os textos (WCAG AA).</li>
+      <li>Link "Pular para o conteúdo", foco visível e navegação completa pelo teclado.</li>
+      <li>Alvos de toque de pelo menos 48 px.</li>
+      <li>Animações discretas, desativadas para quem prefere menos movimento.</li>
+      <li>Nenhuma informação transmitida somente por cor.</li>
+    </ul>
+  </div>
+</section>
+
+  </main>
+
+  <a class="botao botao--ajuda botao--grande ajuda-flutuante" href="../ajuda/index.html">
+    <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+    Precisa de ajuda?
+  </a>
+
+  <footer class="rodape">
+    <div class="container">
+      <div class="rodape__grade">
+        <div>
+          <p><strong>Além do Clima</strong><br>Educação climática e prevenção de desastres.</p>
+          <p>Em emergência, ligue <a href="tel:199"><strong>199</strong></a> (Defesa Civil) ou <a href="tel:193"><strong>193</strong></a> (Bombeiros).</p>
+        </div>
+        <div>
+          <h2>Navegar</h2>
+          <ul>
+            <li><a href="../educativo/index.html">Área educativa</a></li>
+            <li><a href="../emergencial/index.html">Área emergencial</a></li>
+            <li><a href="../ajuda/index.html">Precisa de ajuda?</a></li>
+            <li><a href="../mapa/index.html">Mapa interativo</a></li>
+          </ul>
+        </div>
+        <div>
+          <h2>Sobre</h2>
+          <ul>
+            <li><a href="../sobre-fontes/index.html">Projeto e fontes</a></li>
+            <li><a href="../privacidade/index.html">Privacidade</a></li>
+            <li><a href="../guia-de-estilo/index.html">Guia de estilo</a></li>
+          </ul>
+        </div>
+      </div>
+      <p class="rodape__base">Informações com fonte e data em cada página. Última atualização do site: 01/12/2026. Este site não substitui os alertas oficiais da Defesa Civil.</p>
+    </div>
+  </footer>
+  <script src="../assets/js/funcionalidades.js" defer></script>
+</body>
+</html>

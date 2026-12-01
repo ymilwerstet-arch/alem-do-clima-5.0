@@ -1,0 +1,51 @@
+[
+  {
+    "caminho": "mapa",
+    "titulo": "Mapa interativo do Brasil",
+    "tema": "educativo",
+    "etapa": "Etapa 5",
+    "descricao": "As cinco regiões do país, com previsões oficiais, fonte, data de atualização, período de validade e orientações de segurança para cada uma."
+  },
+  {
+    "caminho": "quiz",
+    "titulo": "Quiz de prevenção",
+    "tema": "educativo",
+    "etapa": "Etapa 6",
+    "descricao": "Cenários ilustrados e simulações de situações de risco, separados por tipo de desastre, com pontuação final e explicação após cada resposta."
+  },
+  {
+    "caminho": "guia",
+    "titulo": "Guia de prevenção em PDF",
+    "tema": "emergencial",
+    "etapa": "Etapa 7",
+    "descricao": "Material para baixar e consultar sem internet: antes, durante e depois, enchentes, deslizamentos, temporais, mochila de emergência e telefones úteis."
+  },
+  {
+    "caminho": "faq",
+    "titulo": "Perguntas frequentes",
+    "tema": "educativo",
+    "etapa": "Etapa 7",
+    "descricao": "Respostas curtas e diretas para as dúvidas mais comuns sobre o El Niño, o clima e a prevenção de desastres."
+  },
+  {
+    "caminho": "educativo/linha-do-tempo",
+    "titulo": "Linha do tempo do El Niño",
+    "tema": "educativo",
+    "etapa": "Etapa 7",
+    "descricao": "O histórico de episódios anteriores do El Niño, do passado até hoje."
+  },
+  {
+    "caminho": "sobre-fontes",
+    "titulo": "Sobre o projeto e as fontes",
+    "tema": "educativo",
+    "etapa": "Etapa 3",
+    "descricao": "Quem faz o Além do Clima, de onde vêm as informações e como elas são atualizadas."
+  },
+  {
+    "caminho": "privacidade",
+    "titulo": "Privacidade e métricas de acesso",
+    "tema": "educativo",
+    "etapa": "Etapa 9",
+    "descricao": "Como os dados de acesso são tratados, de acordo com a LGPD."
+  }
+]

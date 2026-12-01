@@ -1,0 +1,37 @@
+{
+  "nome": "Além do Clima",
+  "slogan": "Educação climática e prevenção de desastres",
+  "descricao": "Plataforma nacional de educação climática, prevenção de riscos e orientação em emergências. Entenda o El Niño e saiba como se proteger.",
+  "url": "https://alem-do-clima.vercel.app",
+  "ultimaAtualizacao": "01/12/2026",
+  "nav": [
+    {
+      "rotulo": "Início",
+      "href": "/"
+    },
+    {
+      "rotulo": "Aprender",
+      "href": "/educativo/"
+    },
+    {
+      "rotulo": "Emergências",
+      "href": "/emergencial/"
+    },
+    {
+      "rotulo": "Mapa",
+      "href": "/mapa/"
+    },
+    {
+      "rotulo": "Quiz",
+      "href": "/quiz/"
+    },
+    {
+      "rotulo": "Guia PDF",
+      "href": "/guia/"
+    },
+    {
+      "rotulo": "Dúvidas",
+      "href": "/faq/"
+    }
+  ]
+}

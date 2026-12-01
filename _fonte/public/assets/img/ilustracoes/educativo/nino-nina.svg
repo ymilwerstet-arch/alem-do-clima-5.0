@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 520" font-family="system-ui,Segoe UI,Arial,sans-serif" role="img" aria-labelledby="t d">
+<title id="t">Pacífico tropical em condições neutras ou de La Niña e durante o El Niño</title>
+<desc id="d">Em condições neutras ou de La Niña, ventos alísios fortes empurram a água quente para o oeste e a água fria sobe na costa da América do Sul. No El Niño, os ventos enfraquecem e a água quente se espalha para o leste.</desc>
+<rect width="640" height="520" rx="18" fill="#06263a"/>
+<g id="painel1"><text x="24" y="38" fill="#fff" font-size="20" font-weight="700">Neutro ou La Niña</text>
+<rect x="24" y="130" width="592" height="100" fill="#0a5aa8"/>
+<ellipse cx="170" cy="150" rx="150" ry="42" fill="#ff7a2f" opacity=".9"/>
+<path d="M440 232c40-60 120-60 176-40v40z" fill="#5fd4ff" opacity=".7"/>
+<g stroke="#fff" stroke-width="3" fill="#fff"><path d="M520 100H150" fill="none"/><path d="M150 100l14-8v16z"/><path d="M450 78H250" fill="none" opacity=".6"/></g>
+<text x="215" y="90" fill="#fff" font-size="14">ventos alísios fortes</text>
+<text x="40" y="120" fill="#ffd9c2" font-size="13">água quente</text><text x="470" y="215" fill="#d9f4ff" font-size="13">água fria sobe</text>
+<text x="24" y="252" fill="#a9c4d6" font-size="13">Oeste · Ásia e Austrália</text><text x="616" y="252" fill="#a9c4d6" font-size="13" text-anchor="end">Leste · América do Sul</text></g>
+<g transform="translate(0,250)"><text x="24" y="38" fill="#fff" font-size="20" font-weight="700">El Niño</text>
+<rect x="24" y="130" width="592" height="100" fill="#0a5aa8"/>
+<ellipse cx="400" cy="150" rx="210" ry="42" fill="#ff7a2f" opacity=".9"/>
+<g stroke="#fff" stroke-width="3" fill="#fff" opacity=".85"><path d="M420 100H330" fill="none"/><path d="M330 100l14-8v16z"/></g>
+<text x="230" y="90" fill="#fff" font-size="14">ventos alísios enfraquecem</text>
+<text x="300" y="125" fill="#ffd9c2" font-size="13">água quente se espalha para o leste</text>
+<text x="24" y="252" fill="#a9c4d6" font-size="13">Oeste</text><text x="616" y="252" fill="#a9c4d6" font-size="13" text-anchor="end">Leste</text></g>
+</svg>
